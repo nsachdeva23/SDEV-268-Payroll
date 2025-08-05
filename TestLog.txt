@@ -1,0 +1,21 @@
+# Test Log
+
+## Login Tests
+✅ Admin can log in with correct credentials  
+✅ Employee can log in with correct credentials  
+✅ Invalid credentials show error
+
+## Payroll Calculations
+✅ Salaried employee weekly salary calculated  
+✅ Hourly employee with overtime calculated  
+✅ Tax deductions applied
+
+## UI Tests
+✅ Admin Dashboard loads with all buttons  
+✅ Employee Dashboard loads  
+✅ Time entry UI opens
+
+## Database
+✅ Tables created on first run  
+✅ Admin user seeded  
+✅ Payroll entries stored and retrieved
